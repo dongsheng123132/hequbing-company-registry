@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "revision": 3,
+  "revision": 5,
   "records": [
     {
       "company": {
@@ -115,6 +115,138 @@
       "publishedAt": "2026-10-03T05:12:53.605Z",
       "updatedAt": "2026-10-03T05:12:53.605Z",
       "verification": "source_recorded"
+    },
+    {
+      "company": {
+        "id": "grand-ocean-marine",
+        "name": "伟海海事 Grand Ocean",
+        "legalName": "偉海海事服務有限公司",
+        "aliases": [
+          "伟海海事",
+          "偉海海事",
+          "伟海海事服务有限公司",
+          "Grand Ocean Marine",
+          "Grand Ocean Marine and Offshore Service Co., Ltd"
+        ],
+        "websites": [
+          "https://v0-preview-mu-seven.vercel.app/"
+        ],
+        "country": "HK",
+        "categories": [
+          "marine-repair"
+        ],
+        "summary": "用户师兄企业。官网自述为 2017 年成立的香港船舶技术服务公司，提供主辅机、艏侧推、部件修复与在航技术服务，并协调内地港口项目。已读取公开网页同步正文；仅收录来源资料，主体、证书、授权及具体项目能力待独立核验。当前使用新版预览域名，老域名尚未切换。",
+        "evidence": [
+          {
+            "id": "about",
+            "url": "https://v0-preview-mu-seven.vercel.app/about",
+            "sourceType": "company_website",
+            "observedAt": "2026-10-09",
+            "note": "读取 about.md，记录香港主体名称、2017 年成立自述和随船维修服务；团队年限为历史履历，不替代公司成立年限。"
+          },
+          {
+            "id": "services",
+            "url": "https://v0-preview-mu-seven.vercel.app/services",
+            "sourceType": "company_website",
+            "observedAt": "2026-10-09",
+            "note": "读取 services.md，记录主辅机、艏侧推、激光熔覆、热交换器与电气液压等服务自述；未核验厂家授权或工艺证书。"
+          },
+          {
+            "id": "network",
+            "url": "https://v0-preview-mu-seven.vercel.app/network",
+            "sourceType": "company_website",
+            "observedAt": "2026-10-09",
+            "note": "读取 network.md，记录香港总部与上海、舟山、青岛、广州、大连服务网络自述；内地子公司不自动等同于香港签约主体。"
+          }
+        ],
+        "offerings": [
+          {
+            "id": "engine-field-repair",
+            "kind": "service",
+            "category": "marine-repair",
+            "title": "主辅机与现场维修",
+            "description": "官网自述提供主辅机大修、现场镗孔、激光对中与电控部件检修；机型、到场、船期和验收按项目确认。",
+            "evidenceIds": [
+              "services",
+              "network"
+            ],
+            "inquiryUrl": "https://v0-preview-mu-seven.vercel.app/contact",
+            "inquiryFields": [
+              "船名或 IMO",
+              "港口与船期",
+              "设备品牌型号",
+              "故障记录或维修范围",
+              "图纸与照片",
+              "备件安排",
+              "登轮条件",
+              "检验验收要求"
+            ]
+          },
+          {
+            "id": "propulsion-repair",
+            "kind": "service",
+            "category": "marine-repair",
+            "title": "艏侧推与密封系统服务",
+            "description": "官网介绍艏侧推大修、监修、轴封粘接与密封更换；对应设备型号、厂家授权及船厂配合条件须核实。",
+            "evidenceIds": [
+              "services"
+            ],
+            "inquiryUrl": "https://v0-preview-mu-seven.vercel.app/contact",
+            "inquiryFields": [
+              "船名或 IMO",
+              "港口或坞期",
+              "设备型号与密封配置",
+              "故障与工作范围",
+              "备件来源",
+              "试验与验收要求"
+            ]
+          },
+          {
+            "id": "component-reconditioning",
+            "kind": "service",
+            "category": "marine-repair",
+            "title": "激光熔覆与部件修复",
+            "description": "官网自述提供激光熔覆与船舶部件修复；材料、损伤、适用工艺及船级社认可范围按项目和有效文件确认。",
+            "evidenceIds": [
+              "services",
+              "network"
+            ],
+            "inquiryUrl": "https://v0-preview-mu-seven.vercel.app/contact",
+            "inquiryFields": [
+              "部件名称与型号",
+              "材料与图纸",
+              "损伤情况与照片",
+              "尺寸与检测记录",
+              "交付地点与日期",
+              "适用工艺和认可要求",
+              "验收报告要求"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "field": "业务范围",
+            "value": "主辅机维修、艏侧推服务、激光熔覆与部件修复、在航技术服务（官网自述）。",
+            "evidenceIds": [
+              "about",
+              "services"
+            ],
+            "validUntil": null
+          }
+        ],
+        "unknowns": [
+          "香港及内地公司登记、签约与施工主体需独立核验",
+          "预览站与老域名关联及正式域名切换待核对",
+          "厂家授权、船级社认可与体系证书须按主体、设备、工艺和当前有效期核验",
+          "网站中的历史履历、客户与合作方说法尚未独立核验",
+          "港口、船期、登轮许可与可派遣人员按项目确认；服务网络不保证立即到场",
+          "公开关联关系：用户师兄企业；收录不代表推荐或排名"
+        ]
+      },
+      "version": 1,
+      "verification": "source_recorded",
+      "publishedAt": "2026-10-09T10:59:26.566Z",
+      "updatedAt": "2026-10-09T10:59:26.566Z"
     },
     {
       "company": {
@@ -361,6 +493,6 @@
       "verification": "source_recorded"
     }
   ],
-  "contentHash": "be0eaeb1000f88c2c31f33314819be780f6165e6906e09b9b60425f64a7665ac",
+  "contentHash": "074ac9ac72813d83c8cb01253fd9f9ffb43b4627e48ebdeac520a314e7c9bea4",
   "notice": "首批为发起人提供的来源资料；收录不等于认证、推荐或排名。来源内容未经独立核验。"
 }

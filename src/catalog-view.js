@@ -2,7 +2,7 @@ import { normalizeBase } from './contracts.js';
 import { catalogStyle } from './catalog-style.js';
 
 const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
-const labels = { 'power-cords':'电源线', 'international-logistics':'国际物流', 'cable-harnesses':'定制线束', 'industrial-design':'工业设计' };
+const labels = { 'power-cords':'电源线', 'international-logistics':'国际物流', 'cable-harnesses':'定制线束', 'industrial-design':'工业设计', 'marine-repair':'船舶设备维修与技术服务' };
 const rankingsUrl = 'https://www.hequbing.com/observe/rankings/';
 const domain = (url) => { try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return url; } };
 const external = 'target="_blank" rel="noopener noreferrer"';

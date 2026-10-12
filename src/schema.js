@@ -12,7 +12,7 @@ export const evidenceSchema = obj({
   observedAt: date, note: text(1000),
 });
 export const offeringSchema = obj({
-  id, kind: { enum: ['product', 'logistics', 'advisory'] }, category: id, title: text(),
+  id, kind: { enum: ['product', 'logistics', 'advisory', 'service'] }, category: id, title: text(),
   description: text(1500), evidenceIds: { ...list(id, 20), minItems: 1 },
   route: obj({ originCountry: country, originCity: nullable(text()), destinationCountry: country,
     destinationCity: nullable(text()), mode: { enum: ['sea', 'air', 'road', 'rail', 'multimodal'] } }),

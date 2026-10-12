@@ -48,6 +48,23 @@ test('投稿待审、角色隔离、重复请求可恢复，审核后公开并�
   const record=await execute(store,'company.get',{id:input.company.id});assert.equal(record.version,1);assert.equal(record.verification,'source_recorded');
   assert.equal((await execute(store,'company.history',{id:input.company.id})).versions.length,1);
 });
+
+test('设备维修服务经投稿审核可查询与询价，不误认物流路线',async t=>{
+  const {store}=await setup(t),input=proposal('marine');
+  input.company.categories=['marine-repair'];
+  input.company.offerings=[{id:'engine-repair',kind:'service',category:'marine-repair',title:'主辅机检修',
+    description:'设备维修测试资料',evidenceIds:[input.company.evidence[0].id],inquiryUrl:input.company.websites[0],
+    inquiryFields:['港口','船期','设备型号']}];
+  assert.deepEqual(validateCompany(input.company),[]);
+  const pending=await execute(store,'proposal.submit',input,alice);await accept(store,pending);
+  const found=await execute(store,'company.search',{category:'marine-repair'});
+  assert.deepEqual(found.items.map(r=>r.company.id),['company-marine']);
+  assert.equal((await execute(store,'company.search',{category:'marine-repair',destinationCountry:'PH'})).total,0);
+  const draft=await execute(store,'inquiry.prepare',{companyId:'company-marine',offeringId:'engine-repair',requirements:[{field:'港口',value:'香港'}]});
+  assert.equal(draft.sent,false);assert.equal(draft.price,null);assert.deepEqual(draft.missingFields,['船期','设备型号']);
+  input.company.offerings[0].route=seed.companies[0].offerings[0].route;
+  assert.ok(validateCompany(input.company).some(e=>e.path==='$.offerings.route'));
+});
 test('并发审核只接受一个旧版本，拒绝陈旧覆盖，保留先前资料',async t=>{
   const {store}=await setup(t);const old=await execute(store,'company.get',{id:'cpent'});
   const update=(key)=>({schemaVersion:'1.0',operation:'replace',company:{...old.company,summary:`更新 ${key}`},expectedVersion:1,idempotencyKey:`update-${key}`,publicationConsent:true,reason:key});
