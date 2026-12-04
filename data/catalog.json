@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "revision": 5,
+  "revision": 29,
   "records": [
     {
       "company": {
@@ -12,7 +12,7 @@
           "CPENT"
         ],
         "websites": [
-          "https://cpent-global.vercel.app/",
+          "https://new.cptele.com/",
           "https://www.cptele.com/"
         ],
         "country": "CN",
@@ -20,14 +20,21 @@
           "power-cords",
           "cable-harnesses"
         ],
-        "summary": "用户提供的电源线与连接器企业资料，涵盖 AC 电源线、IEC 连接器与定制线束。企业介绍来自授权本地网站内容；证书具体型号、主体和有效性需独立核验。",
+        "summary": "【项目合作方／企业提供资料】电源线与连接器制造商，产品涵盖多国标准 AC 电源线、IEC 60320 连接器、防水连接器与定制线束。2026-12-04 已核验线上双语站 new.cptele.com 与老站 www.cptele.com；证书按具体型号、主体和有效期独立核验。",
         "evidence": [
+          {
+            "id": "new-site-20261204",
+            "url": "https://new.cptele.com/",
+            "sourceType": "company_website",
+            "observedAt": "2026-12-04",
+            "note": "2026-12-04 实测 HTTP 200，含中英双语产品页、llms.txt 与 166 条 sitemap URL。"
+          },
           {
             "id": "website-source",
             "url": "https://cpent-global.vercel.app/",
             "sourceType": "owner_supplied",
             "observedAt": "2026-10-03",
-            "note": "用户提供网站；本次从其授权本地网站源 data.mjs 的 SITE 与 CATS 核对名称和产品分类，线上页面未成功抓取。未公开本地客户素材、证书扫描件或开票资料。"
+            "note": "历史预览来源保留；正式英文及双语入口已切换至 new.cptele.com。"
           }
         ],
         "offerings": [
@@ -38,9 +45,10 @@
             "title": "AC 电源线与插头线",
             "description": "网站资料列出不同市场插头规格的 AC 电源线。具体型号、额定参数和认证范围按实际型号核验。",
             "evidenceIds": [
+              "new-site-20261204",
               "website-source"
             ],
-            "inquiryUrl": "https://cpent-global.vercel.app/",
+            "inquiryUrl": "https://new.cptele.com/",
             "inquiryFields": [
               "目标销售国家",
               "插头及设备端型号",
@@ -59,9 +67,10 @@
             "title": "IEC 连接器与电源线组",
             "description": "网站产品分类包含 IEC C5、C7、C13 等设备端连接器及线组；选型需核对具体参数。",
             "evidenceIds": [
+              "new-site-20261204",
               "website-source"
             ],
-            "inquiryUrl": "https://cpent-global.vercel.app/",
+            "inquiryUrl": "https://new.cptele.com/",
             "inquiryFields": [
               "两端连接器型号",
               "额定电压与电流",
@@ -79,9 +88,10 @@
             "title": "定制线束",
             "description": "网站资料列有 OEM／ODM 定制线束；需按图纸或样品确认能力与报价。",
             "evidenceIds": [
+              "new-site-20261204",
               "website-source"
             ],
-            "inquiryUrl": "https://cpent-global.vercel.app/",
+            "inquiryUrl": "https://new.cptele.com/",
             "inquiryFields": [
               "用途",
               "图纸或规格说明",
@@ -99,7 +109,7 @@
             "field": "产品分类",
             "value": "AC 电源线、IEC 连接器与电源线组、定制线束（用户提供的网站内容）。",
             "evidenceIds": [
-              "website-source"
+              "new-site-20261204"
             ],
             "validUntil": null
           }
@@ -111,10 +121,181 @@
           "价格、起订量、产能和交期需供应商按单确认"
         ]
       },
-      "version": 1,
+      "version": 2,
+      "verification": "source_recorded",
       "publishedAt": "2026-10-03T05:12:53.605Z",
-      "updatedAt": "2026-10-03T05:12:53.605Z",
-      "verification": "source_recorded"
+      "updatedAt": "2026-12-04T13:30:03.433Z"
+    },
+    {
+      "company": {
+        "id": "dfpost",
+        "name": "通达方物流",
+        "legalName": null,
+        "aliases": [
+          "DFPost",
+          "通达方国际物流"
+        ],
+        "websites": [
+          "https://www.dfpost.com/"
+        ],
+        "country": "CN",
+        "categories": [
+          "international-logistics"
+        ],
+        "summary": "【公开官网收录／无关联同行】广东跨境电商出口物流服务商，官网自述提供深圳国际快递、国际专线、FBA 头程及仓储代发货服务。具体东南亚/菲律宾渠道条款须向官方核实。",
+        "evidence": [
+          {
+            "id": "official-site",
+            "url": "https://www.dfpost.com/",
+            "sourceType": "company_website",
+            "observedAt": "2026-12-04",
+            "note": "2026-12-04 实测官网 HTTP 200，标题为 深圳国际快递_国际专线_FBA头程_仓储代发货_广东跨境电商出口物流解决方案。"
+          }
+        ],
+        "offerings": [
+          {
+            "id": "intl-line",
+            "kind": "logistics",
+            "category": "international-logistics",
+            "title": "跨境国际专线服务",
+            "description": "官网自述提供跨境国际专线与仓储代发服务；菲律宾方向具体渠道路由与费用需按单确认。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "route": {
+              "originCountry": "CN",
+              "originCity": "深圳",
+              "destinationCountry": "PH",
+              "destinationCity": null,
+              "mode": "air"
+            },
+            "inquiryUrl": "https://www.dfpost.com/",
+            "inquiryFields": [
+              "起运地",
+              "目的国及地址",
+              "品名",
+              "重量与尺寸"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "field": "主营类别",
+            "value": "国际快递、国际专线、FBA 头程与仓储代发货（官网自述）。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "validUntil": null
+          }
+        ],
+        "unknowns": [
+          "具体线路时效、税费包含项与赔偿标准须以官网实时公告为准",
+          "本条仅基于公开官网记录，无任何商业关联"
+        ]
+      },
+      "version": 1,
+      "verification": "source_recorded",
+      "publishedAt": "2026-12-04T13:30:03.511Z",
+      "updatedAt": "2026-12-04T13:30:03.511Z"
+    },
+    {
+      "company": {
+        "id": "dimerco",
+        "name": "中菲行 Dimerco",
+        "legalName": null,
+        "aliases": [
+          "Dimerco Express Group",
+          "中菲行国际物流"
+        ],
+        "websites": [
+          "https://dimerco.com/"
+        ],
+        "country": "TW",
+        "categories": [
+          "international-logistics"
+        ],
+        "summary": "【公开官网收录／无关联同行】亚太区综合国际货运代理集团（Dimerco Express Group），官网公开介绍涵盖中国大陆及东南亚多国空运、海运与报关物流服务。实际航线、价格与清关条款须直接向官网确认。",
+        "evidence": [
+          {
+            "id": "official-site",
+            "url": "https://dimerco.com/",
+            "sourceType": "company_website",
+            "observedAt": "2026-12-04",
+            "note": "2026-12-04 实测官网 HTTP 200，标题为 Global Logistics | Asia Pac focus | Dimerco Express Group。"
+          }
+        ],
+        "offerings": [
+          {
+            "id": "apac-sea",
+            "kind": "logistics",
+            "category": "international-logistics",
+            "title": "亚太海运货运代理",
+            "description": "官网自述提供亚太区海运拼箱与整柜货代及清关服务；中国至菲律宾航线与报价需按单确认。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "route": {
+              "originCountry": "CN",
+              "originCity": null,
+              "destinationCountry": "PH",
+              "destinationCity": null,
+              "mode": "sea"
+            },
+            "inquiryUrl": "https://dimerco.com/",
+            "inquiryFields": [
+              "起运地",
+              "目的地",
+              "货物品名",
+              "体积或箱型",
+              "重量",
+              "贸易条款"
+            ]
+          },
+          {
+            "id": "apac-air",
+            "kind": "logistics",
+            "category": "international-logistics",
+            "title": "亚太空运货运代理",
+            "description": "官网自述提供亚太区国际空运及跨境清关服务；具体时效与计费标准以官方报价为准。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "route": {
+              "originCountry": "CN",
+              "originCity": null,
+              "destinationCountry": "PH",
+              "destinationCity": null,
+              "mode": "air"
+            },
+            "inquiryUrl": "https://dimerco.com/",
+            "inquiryFields": [
+              "起运地",
+              "目的地",
+              "货物品名",
+              "尺寸与毛重",
+              "期望交期"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "field": "区域定位",
+            "value": "官网定位为聚焦亚太区的全球国际货运代理服务商（官网自述）。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "validUntil": null
+          }
+        ],
+        "unknowns": [
+          "具体菲律宾单票报价、最低起运量与清关条款须直接联系官方确认",
+          "本条仅基于公开官网记录，不代表认证、推荐或合作关系"
+        ]
+      },
+      "version": 1,
+      "verification": "source_recorded",
+      "publishedAt": "2026-12-04T13:30:03.465Z",
+      "updatedAt": "2026-12-04T13:30:03.465Z"
     },
     {
       "company": {
@@ -247,6 +428,207 @@
       "verification": "source_recorded",
       "publishedAt": "2026-10-09T10:59:26.566Z",
       "updatedAt": "2026-10-09T10:59:26.566Z"
+    },
+    {
+      "company": {
+        "id": "hst56",
+        "name": "恒盛通物流",
+        "legalName": null,
+        "aliases": [
+          "HST56",
+          "深圳市恒盛通物流"
+        ],
+        "websites": [
+          "https://www.hst56.com/"
+        ],
+        "country": "CN",
+        "categories": [
+          "international-logistics"
+        ],
+        "summary": "【公开官网收录／无关联同行】深圳跨境电商国际物流服务商，官网自述覆盖国际海运、空运、国际快递、FBA 头程及多国专线解决方案。具体菲律宾海空运时效与报价需直接向官方核对。",
+        "evidence": [
+          {
+            "id": "official-site",
+            "url": "https://www.hst56.com/",
+            "sourceType": "company_website",
+            "observedAt": "2026-12-04",
+            "note": "2026-12-04 实测官网 HTTP 200，标题为 恒盛通物流 | 国际物流_海运空运_国际快递 / FBA 头程 _全球跨境电商物流解决方案。"
+          }
+        ],
+        "offerings": [
+          {
+            "id": "sea-line",
+            "kind": "logistics",
+            "category": "international-logistics",
+            "title": "跨境海运与专线服务",
+            "description": "官网自述提供国际海运与跨境专线物流；中国至菲律宾具体清关方式与运费以官方确认单为准。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "route": {
+              "originCountry": "CN",
+              "originCity": "深圳",
+              "destinationCountry": "PH",
+              "destinationCity": null,
+              "mode": "sea"
+            },
+            "inquiryUrl": "https://www.hst56.com/",
+            "inquiryFields": [
+              "起运地",
+              "目的地",
+              "货类与品名",
+              "总体积与毛重"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "field": "主营类别",
+            "value": "国际海运、国际空运、国际快递与 FBA 头程物流（官网自述）。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "validUntil": null
+          }
+        ],
+        "unknowns": [
+          "菲律宾专线最新价格、敏感货承运清单及清关责任须按单核实",
+          "本条仅基于公开官网记录，无任何商业关联"
+        ]
+      },
+      "version": 1,
+      "verification": "source_recorded",
+      "publishedAt": "2026-12-04T13:30:03.498Z",
+      "updatedAt": "2026-12-04T13:30:03.498Z"
+    },
+    {
+      "company": {
+        "id": "interpower",
+        "name": "Interpower",
+        "legalName": null,
+        "aliases": [
+          "Interpower Corporation"
+        ],
+        "websites": [
+          "https://www.interpower.com/"
+        ],
+        "country": "US",
+        "categories": [
+          "power-cords"
+        ],
+        "summary": "【公开官网收录／无关联同行】国际电源线与 IEC 60320 电源组件制造商与供应商，官网公开提供多国插头标准资料、IEC 连接器组件及小批量采购服务。具体参数与交期须以官方页面为准。",
+        "evidence": [
+          {
+            "id": "official-site",
+            "url": "https://www.interpower.com/",
+            "sourceType": "company_website",
+            "observedAt": "2026-12-04",
+            "note": "2026-12-04 实测官网 HTTP 200，标题为 Interpower Website。"
+          }
+        ],
+        "offerings": [
+          {
+            "id": "iec-cords",
+            "kind": "product",
+            "category": "power-cords",
+            "title": "多国标准电源线与 IEC 60320 组件",
+            "description": "官网自述提供美规、欧规、英规等多国 AC 电源线及 IEC 60320 连接器；选型参数以官方料号为准。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "inquiryUrl": "https://www.interpower.com/",
+            "inquiryFields": [
+              "国家标准",
+              "IEC 连接器型号",
+              "线长与线规",
+              "采购数量"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "field": "产品方向",
+            "value": "多国标准 AC 电源线与 IEC 60320 电源系统组件（官网自述）。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "validUntil": null
+          }
+        ],
+        "unknowns": [
+          "最新单价、交期与区域分销政策须直接向官方核实",
+          "本条仅基于公开官网记录，无任何商业关联"
+        ]
+      },
+      "version": 1,
+      "verification": "source_recorded",
+      "publishedAt": "2026-12-04T13:30:03.553Z",
+      "updatedAt": "2026-12-04T13:30:03.553Z"
+    },
+    {
+      "company": {
+        "id": "kaweei",
+        "name": "Kaweei",
+        "legalName": null,
+        "aliases": [
+          "Kaweei Wire Harness"
+        ],
+        "websites": [
+          "https://www.kaweei.com/"
+        ],
+        "country": "CN",
+        "categories": [
+          "power-cords",
+          "cable-harnesses"
+        ],
+        "summary": "【公开官网收录／无关联同行】定制线束与电缆组件制造商，官网自述提供 OEM/ODM 定制线束、电源线及工业/医疗连接线组件加工。具体认证与工厂主体信息须按单独立核实。",
+        "evidence": [
+          {
+            "id": "official-site",
+            "url": "https://www.kaweei.com/",
+            "sourceType": "company_website",
+            "observedAt": "2026-12-04",
+            "note": "2026-12-04 实测官网 HTTP 200，标题为 Custom Wire Harness & Cable Assembly Manufacturer | Kaweei。"
+          }
+        ],
+        "offerings": [
+          {
+            "id": "custom-cable-assembly",
+            "kind": "product",
+            "category": "cable-harnesses",
+            "title": "定制线束与电缆组件",
+            "description": "官网自述提供定制线束与电缆组件加工服务；具体参数、交期与认证按图纸核实。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "inquiryUrl": "https://www.kaweei.com/",
+            "inquiryFields": [
+              "线束图纸或规格",
+              "连接器型号",
+              "数量",
+              "认证与测试要求"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "field": "产品方向",
+            "value": "定制线束与电缆组件制造（官网自述）。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "validUntil": null
+          }
+        ],
+        "unknowns": [
+          "具体签约主体、证书范围、最小起订量与交期须按单核实",
+          "本条仅基于公开官网记录，无任何商业关联"
+        ]
+      },
+      "version": 1,
+      "verification": "source_recorded",
+      "publishedAt": "2026-12-04T13:30:03.598Z",
+      "updatedAt": "2026-12-04T13:30:03.598Z"
     },
     {
       "company": {
@@ -388,6 +770,145 @@
     },
     {
       "company": {
+        "id": "longwell",
+        "name": "良維科技 Longwell",
+        "legalName": null,
+        "aliases": [
+          "Longwell",
+          "良维科技"
+        ],
+        "websites": [
+          "https://www.longwell.com/"
+        ],
+        "country": "TW",
+        "categories": [
+          "power-cords",
+          "cable-harnesses"
+        ],
+        "summary": "【公开官网收录／无关联同行】电源线组与信号线束制造商（良維科技 Longwell），官网自述产品应用于服务器、消费电子、家电及新能源领域。具体安规证书与产能信息须向官方确认。",
+        "evidence": [
+          {
+            "id": "official-site",
+            "url": "https://www.longwell.com/",
+            "sourceType": "company_website",
+            "observedAt": "2026-12-04",
+            "note": "2026-12-04 实测官网 HTTP 200，标题为 良維科技 Longwell | Homepage。"
+          }
+        ],
+        "offerings": [
+          {
+            "id": "ac-cord-sets",
+            "kind": "product",
+            "category": "power-cords",
+            "title": "多国安规电源线组与线束",
+            "description": "官网自述提供 AC 电源线组与电子线束产品；具体料号认证与起订量需按单核实。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "inquiryUrl": "https://www.longwell.com/",
+            "inquiryFields": [
+              "目标市场安规",
+              "插头与尾端型号",
+              "线材规格",
+              "采购量"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "field": "产品方向",
+            "value": "电源线组与电子连接线束制造（官网自述）。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "validUntil": null
+          }
+        ],
+        "unknowns": [
+          "具体打样条件、最小起订量与报价须直接联系官方确认",
+          "本条仅基于公开官网记录，无任何商业关联"
+        ]
+      },
+      "version": 1,
+      "verification": "source_recorded",
+      "publishedAt": "2026-12-04T13:30:03.567Z",
+      "updatedAt": "2026-12-04T13:30:03.567Z"
+    },
+    {
+      "company": {
+        "id": "pfc56",
+        "name": "皇家国际物流 PFC",
+        "legalName": null,
+        "aliases": [
+          "PFC Express",
+          "皇家物流"
+        ],
+        "websites": [
+          "https://www.pfcexpress.com/"
+        ],
+        "country": "CN",
+        "categories": [
+          "international-logistics"
+        ],
+        "summary": "【公开官网收录／无关联同行】深圳跨境电商与国际进出口物流服务商，官网自述提供国际快递、国际小包、东南亚及多国专线与电商仓储服务。具体菲律宾渠道报价与时效需按单向其官网核实。",
+        "evidence": [
+          {
+            "id": "official-site",
+            "url": "https://www.pfcexpress.com/",
+            "sourceType": "company_website",
+            "observedAt": "2026-12-04",
+            "note": "2026-12-04 实测官网 HTTP 200，标题为 PFC皇家国际物流-深圳国际快递_国际小包_电商仓储_专业跨境电商进出口物流服务提供商。"
+          }
+        ],
+        "offerings": [
+          {
+            "id": "ph-air-line",
+            "kind": "logistics",
+            "category": "international-logistics",
+            "title": "跨境空运与东南亚专线",
+            "description": "官网自述提供深圳发往多国（含东南亚）跨境物流与小包/专线服务；具体派送范围与报价按单确认。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "route": {
+              "originCountry": "CN",
+              "originCity": "深圳",
+              "destinationCountry": "PH",
+              "destinationCity": null,
+              "mode": "air"
+            },
+            "inquiryUrl": "https://www.pfcexpress.com/",
+            "inquiryFields": [
+              "起运地",
+              "目的国及邮编",
+              "品名",
+              "重量与尺寸",
+              "是否带电"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "field": "主营类别",
+            "value": "跨境电商国际快递、国际小包、国际专线与电商仓储（官网自述）。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "validUntil": null
+          }
+        ],
+        "unknowns": [
+          "菲律宾具体双清包税细则、实时运价与赔付规则须以官网报价为准",
+          "本条仅基于公开官网记录，无任何商业关联"
+        ]
+      },
+      "version": 1,
+      "verification": "source_recorded",
+      "publishedAt": "2026-12-04T13:30:03.484Z",
+      "updatedAt": "2026-12-04T13:30:03.484Z"
+    },
+    {
+      "company": {
         "id": "phibong",
         "name": "菲邦国际物流",
         "legalName": "深圳市菲邦国际物流有限公司",
@@ -402,14 +923,21 @@
         "categories": [
           "international-logistics"
         ],
-        "summary": "官网介绍的菲律宾专线服务商，提供海运、空运及门到门服务。首批由项目发起人提供网站，已记录来源，尚未独立核验资质、承运关系及履约表现。",
+        "summary": "【项目合作方／企业提供资料】中国至菲律宾国际物流专线服务商，官网自述提供海运、空运及 DDP 双清包税到门服务，并提供公开的 CBM 与计费重计算工具。具体价格、时效与承运条款须按单以报价单为准。",
         "evidence": [
           {
             "id": "website",
             "url": "https://www.phibong.com/",
             "sourceType": "company_website",
-            "observedAt": "2026-10-03",
-            "note": "官网首页列出公司名称、深圳仓地址和菲律宾海运／空运服务。营销价格及不同位置的时效表述不作为有效报价。"
+            "observedAt": "2026-12-04",
+            "note": "2026-12-04 实测 HTTP 200；官网列出深圳宝安福永仓地址及菲律宾海运/空运服务，限时促销价不作为长期承诺。"
+          },
+          {
+            "id": "cbm-tool-20261204",
+            "url": "https://www.phibong.com/tools/cbm-calculator/",
+            "sourceType": "company_website",
+            "observedAt": "2026-12-04",
+            "note": "2026-12-04 实测 HTTP 200，提供免费在线海运 CBM 与空运体积重（除 6000）计算器。"
           }
         ],
         "offerings": [
@@ -478,6 +1006,14 @@
               "website"
             ],
             "validUntil": null
+          },
+          {
+            "field": "在线工具",
+            "value": "官网提供免登录海运 CBM 与空运计费重在线计算器（phibong.com/tools/cbm-calculator/）。",
+            "evidenceIds": [
+              "cbm-tool-20261204"
+            ],
+            "validUntil": null
           }
         ],
         "unknowns": [
@@ -487,12 +1023,216 @@
           "承运／代理关系、清关责任、保险与货类限制待确认"
         ]
       },
-      "version": 1,
+      "version": 2,
+      "verification": "source_recorded",
       "publishedAt": "2026-10-03T05:12:53.605Z",
-      "updatedAt": "2026-10-03T05:12:53.605Z",
-      "verification": "source_recorded"
+      "updatedAt": "2026-12-04T13:30:03.447Z"
+    },
+    {
+      "company": {
+        "id": "sf-international",
+        "name": "顺丰国际 SF International",
+        "legalName": null,
+        "aliases": [
+          "顺丰国际",
+          "SF Express International"
+        ],
+        "websites": [
+          "https://www.sf-international.com/"
+        ],
+        "country": "CN",
+        "categories": [
+          "international-logistics"
+        ],
+        "summary": "【公开官网收录／无关联同行】大型综合物流企业国际业务板块，官网自述提供国际标快、国际特惠、国际重货及跨境供应链服务，覆盖包括东南亚在内的多个国家和地区。具体菲律宾商业清关与计费以官方公告为准。",
+        "evidence": [
+          {
+            "id": "official-site",
+            "url": "https://www.sf-international.com/",
+            "sourceType": "company_website",
+            "observedAt": "2026-12-04",
+            "note": "2026-12-04 实测官网 HTTP 200（跳转至中文版全球物流服务|顺丰国际）。"
+          }
+        ],
+        "offerings": [
+          {
+            "id": "intl-express-ph",
+            "kind": "logistics",
+            "category": "international-logistics",
+            "title": "国际快递与跨境重货",
+            "description": "官网自述提供中国大陆至海外多国（含东南亚）国际快递与重货运输服务；具体禁限寄与关税规则须以官方为准。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "route": {
+              "originCountry": "CN",
+              "originCity": null,
+              "destinationCountry": "PH",
+              "destinationCity": null,
+              "mode": "air"
+            },
+            "inquiryUrl": "https://www.sf-international.com/",
+            "inquiryFields": [
+              "寄件城市",
+              "收件国家与邮编",
+              "托寄物类型",
+              "重量与尺寸"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "field": "主营类别",
+            "value": "全球国际快递、国际重货与跨境供应链物流（官网自述）。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "validUntil": null
+          }
+        ],
+        "unknowns": [
+          "是否承接特定敏感货及商业 DDP 清关条件须直接向官方客服确认",
+          "本条仅基于公开官网记录，无任何商业关联"
+        ]
+      },
+      "version": 1,
+      "verification": "source_recorded",
+      "publishedAt": "2026-12-04T13:30:03.525Z",
+      "updatedAt": "2026-12-04T13:30:03.525Z"
+    },
+    {
+      "company": {
+        "id": "volex",
+        "name": "Volex",
+        "legalName": null,
+        "aliases": [
+          "Volex plc",
+          "豪利士"
+        ],
+        "websites": [
+          "https://www.volex.com/"
+        ],
+        "country": "GB",
+        "categories": [
+          "power-cords",
+          "cable-harnesses"
+        ],
+        "summary": "【公开官网收录／无关联同行】全球电源线、连接线束与制造解决方案上市公司，官网自述覆盖消费电子、数据中心、医疗与工业领域电源产品及定制线束。具体产品规格与认证须以官方规格书为准。",
+        "evidence": [
+          {
+            "id": "official-site",
+            "url": "https://www.volex.com/",
+            "sourceType": "company_website",
+            "observedAt": "2026-12-04",
+            "note": "2026-12-04 实测官网 HTTP 200，标题为 Volex | Global Power, Connectivity & Manufacturing Solutions。"
+          }
+        ],
+        "offerings": [
+          {
+            "id": "global-power-cords",
+            "kind": "product",
+            "category": "power-cords",
+            "title": "全球标准电源线与连接方案",
+            "description": "官网自述提供多国安规 AC 电源线、数据中心电源组件与定制线束；具体起订量与料号认证以官方为准。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "inquiryUrl": "https://www.volex.com/",
+            "inquiryFields": [
+              "目标地区标准",
+              "额定电流电压",
+              "连接器型号",
+              "预估年用量"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "field": "产品方向",
+            "value": "电源线、高速互联与复杂线束制造解决方案（官网自述）。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "validUntil": null
+          }
+        ],
+        "unknowns": [
+          "具体工厂分布、最小起订量与交期须直接联系官方确认",
+          "本条仅基于公开官网记录，无任何商业关联"
+        ]
+      },
+      "version": 1,
+      "verification": "source_recorded",
+      "publishedAt": "2026-12-04T13:30:03.539Z",
+      "updatedAt": "2026-12-04T13:30:03.539Z"
+    },
+    {
+      "company": {
+        "id": "wellshin",
+        "name": "維熹科技 Well Shin",
+        "legalName": null,
+        "aliases": [
+          "Well Shin Technology",
+          "维熹科技"
+        ],
+        "websites": [
+          "https://www.wellshin.com.tw/"
+        ],
+        "country": "TW",
+        "categories": [
+          "power-cords",
+          "cable-harnesses"
+        ],
+        "summary": "【公开官网收录／无关联同行】电源线组、插头插座与机电连接件制造商（維熹科技股份有限公司），官网公开介绍覆盖多国安规 AC 电源线与工业/家电线组。具体型号与认证须以官方规格书为准。",
+        "evidence": [
+          {
+            "id": "official-site",
+            "url": "https://www.wellshin.com.tw/",
+            "sourceType": "company_website",
+            "observedAt": "2026-12-04",
+            "note": "2026-12-04 实测官网 HTTP 200，标题为 維熹科技股份有限公司Well Shin Technology Co., Ltd.。"
+          }
+        ],
+        "offerings": [
+          {
+            "id": "power-cord-assemblies",
+            "kind": "product",
+            "category": "power-cords",
+            "title": "AC 电源线组与连接件",
+            "description": "官网自述提供多国安规电源线及连接组件；具体安规证书按具体料号核验。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "inquiryUrl": "https://www.wellshin.com.tw/",
+            "inquiryFields": [
+              "插头规格",
+              "额定电压电流",
+              "线长",
+              "认证需求"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "field": "产品方向",
+            "value": "电源线组与插头连接组件制造（官网自述）。",
+            "evidenceIds": [
+              "official-site"
+            ],
+            "validUntil": null
+          }
+        ],
+        "unknowns": [
+          "具体交期、起订量及证书有效期须按具体订单向官方核验",
+          "本条仅基于公开官网记录，无任何商业关联"
+        ]
+      },
+      "version": 1,
+      "verification": "source_recorded",
+      "publishedAt": "2026-12-04T13:30:03.583Z",
+      "updatedAt": "2026-12-04T13:30:03.583Z"
     }
   ],
-  "contentHash": "074ac9ac72813d83c8cb01253fd9f9ffb43b4627e48ebdeac520a314e7c9bea4",
-  "notice": "首批为发起人提供的来源资料；收录不等于认证、推荐或排名。来源内容未经独立核验。"
+  "contentHash": "0def190a721bb107c0e62cefe060465b116998c7a3d7269586079e80a2df9582",
+  "notice": "本目录由贺去病（hequbing.com）维护，混合收录公开官网同行与项目合作方资料（每条均显式标注关系与观测日期）。默认按 ID 字母序排列，收录不等于认证、推荐或排名。"
 }
