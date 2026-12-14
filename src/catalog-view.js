@@ -42,7 +42,7 @@ export function renderCatalog(catalog, basePath = '/observe', transport = 'http'
   const intro = transport === 'github'
     ? `当前通过 <a href="https://github.com/dongsheng123132/hequbing-company-registry/issues/new?template=company.yml">GitHub 提交资料</a>；你的 AI 可以用自己的 GitHub 授权投稿。维护者审核后更新公开快照，API 契约供自托管服务使用。`
     : '投稿 API 需要维护者发放的独立令牌；在线投稿由配套服务处理。';
-  return `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><base href="${b}/"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="贺去病企业档案：查询企业业务、官网与资料来源，探索品牌在 AI 中的认知。"><title>企业档案 · 贺去病品牌 AI 认知榜</title><style>${catalogStyle}</style></head>
+  return `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><base href="${b}/"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="贺去病企业档案与品牌 AI 认知观察：查询一家公司的业务、官网与资料来源，看 AI 在回答采购问题时怎么描述它。"><title>企业档案 · 贺去病品牌 AI 认知榜</title><style>${catalogStyle}</style></head>
   <body><a class="skip-link" href="#directory">跳转至企业档案</a><header class="shell"><nav class="site-nav" aria-label="主导航">
   <a class="brand" href="${rankingsUrl}" aria-label="贺去病品牌 AI 认知榜首页"><span class="brand-seal" aria-hidden="true">贺</span><span class="brand-copy"><span class="brand-name">贺去病</span><span class="brand-subtitle">品牌 AI 认知榜</span></span></a>
   <div class="nav-links"><a href="${rankingsUrl}">行业观察</a><a href="${b}/" aria-current="page">企业档案</a><a href="${rankingsUrl}methodology.html">研究方法</a><a href="https://www.hequbing.com/about.html#contact">联系我们</a></div></nav>
